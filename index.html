@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>صفحتي الشخصية</title>
+  <style>
+    body {
+      font-family: "Cairo", sans-serif;
+      background: linear-gradient(45deg, #0f0f27,#202343,#2c2d64);
+      color: #fff;
+      text-align: center;
+      margin: 0;
+      padding: 0;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      overflow-x: hidden;
+    }
+
+    /* ✨ أنميشن عامة */
+    @keyframes fadeInUp {
+      0% {
+        opacity: 0;
+        transform: translateY(30px);
+      }
+      100% {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes pulse {
+      0% { transform: scale(1); }
+      50% { transform: scale(1.05); }
+      100% { transform: scale(1); }
+    }
+
+    .container {
+      width: 90%;
+      max-width: 400px;
+      background: #0f0f27;
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      border-radius: 16px;
+      padding: 30px;
+      box-shadow: 0 0 20px rgba(0,0,0,0.3);
+      animation: fadeInUp 1s ease-out;
+    }
+
+    .avatar {
+      width: 100px;
+      height: 100px;
+      border-radius: 50%;
+      border: 3px solid #00aaff;
+      margin-bottom: 10px;
+      object-fit: cover;
+      animation: fadeInUp 1s ease-out 0.2s both;
+    }
+
+    h2 {
+      margin: 5px 0 15px;
+      font-size: 1.4rem;
+      color: #00ccff;
+      animation: fadeInUp 1s ease-out 0.3s both;
+    }
+
+    p {
+      font-size: 0.9rem;
+      color: #aaa;
+      margin-bottom: 20px;
+      animation: fadeInUp 1s ease-out 0.4s both;
+    }
+
+    .link {
+      display: block;
+      color: white;
+      text-decoration: none;
+      padding: 12px;
+      border-radius: 10px;
+      margin: 10px 0;
+      font-weight: bold;
+      opacity: 0;
+      transform: translateY(20px);
+      animation: fadeInUp 0.7s ease-out forwards;
+    }
+
+    /* ظهور تدريجي للأزرار */
+    .link:nth-child(5) { animation-delay: 0.5s; }
+    .link:nth-child(6) { animation-delay: 0.6s; }
+    .link:nth-child(7) { animation-delay: 0.7s; }
+    .link:nth-child(8) { animation-delay: 0.8s; }
+    .link:nth-child(9) { animation-delay: 0.9s; }
+
+    .link:hover {
+      transform: scale(1.05);
+     /* animation: pulse 0.6s ease-in-out;*/
+    }
+
+    /* الألوان */
+    #linkA { background-color: blue; }
+    #linkA:hover { background-color: rgb(2, 2, 178); }
+
+    #linkB { background-color: green; }
+    #linkB:hover { background-color: rgb(2, 197, 2); }
+
+    #linkC { background-color: red; }
+    #linkC:hover { background-color: rgb(197, 2, 2); }
+
+    #linkD { background-color: black; }
+    #linkD:hover { background-color: rgb(40, 40, 40); }
+
+    #linkE {
+      background: linear-gradient(to right, rgb(179, 0, 255), rgb(242, 0, 255), rgb(255, 0, 106), rgb(255, 145, 0));
+    }
+    #linkE:hover {
+      background: linear-gradient(to left, rgb(179, 0, 255), rgb(242, 0, 255), rgb(255, 0, 106), rgb(255, 145, 0));
+    }
+
+    footer {
+      margin-top: 20px;
+      font-size: 0.8rem;
+      color: #888;
+      animation: fadeInUp 1s ease-out 1s both;
+    }
+
+    footer a {
+      color: #00ccff;
+      text-decoration: none;
+    }
+
+    footer a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <img src="draze.jpg" alt="avatar" class="avatar">
+    <h2>دراز | Draze</h2>
+    <p>مبرمج ومصمم مواقع ويب</p>
+
+    <a class="link" id="linkA" href="https://www.facebook.com/" target="_blank">فيسبوك</a>
+    <a class="link" id="linkB" href="https://wa.me/+212600000000" target="_blank">واتساب</a>
+    <a class="link" id="linkC" href="https://youtube.com/" target="_blank">يوتوب</a>
+    <a class="link" id="linkD" href="https://tiktok.com/" target="_blank">تيكتوك</a>
+    <a class="link" id="linkE" href="https://instagram.com/" target="_blank">انستغرام</a>
+  </div>
+
+  <footer>
+    <p>© 2025 <a href="#">Draze</a> - جميع الحقوق محفوظة</p>
+  </footer>
+
+</body>
+</html>
